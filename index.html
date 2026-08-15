@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form </title>
+    <style>
+ *{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   font-family:Arial,sans-serif;
+
+  }
+ body
+ {
+ background:#d9e8d2;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ min-height:100vh;
+ }
+  form
+  {
+    width:400px;
+    background:#dfffd8;
+    padding:15px;
+    border:10px solid white;
+  }
+  h1
+  {
+  text-align: center;
+  margin-bottom:20px;
+  font-size:28px;
+  }
+  label
+  {
+   display:block;
+   margin-top:8px;
+   font-size:14px;
+   font-weight:bold;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="number"],
+  input[type="date"],
+  select,textarea
+  {
+   width:300px;
+   padding:12px;
+   margin-top:8px;
+   border:3px solid #00d9ff;
+   border-radius:4px;
+   font-size:16;
+  }
+ button
+  {
+   width:86%;
+   margin-top:15px;
+   padding:8px;
+   background:#2147ff;
+   color:#7CFC00;
+   border:none;
+   border-radius:5px;
+   font-size:15px;
+   font-weight:bold;
+   cursor:pointer;
+   transition: all 0.3s ease;
+  }
+  button:hover
+  {
+   background:#1538d4;
+   transform:translateY(-2px);
+   box-shadow: 0 8px 20px rgba(0,0,0,0,25);
+  }
+  footer
+  {
+   background-color:transparent;
+   color:black;
+   text-align:center;
+   padding:15px;
+   position:fixed;
+   bottom:0;
+   left:0;
+   font-size:14px;
+   box-shadow:0-2px 8px rgba(0,0,0,o,2);
+  }
+
+    </style>
+    
+</head>
+<body>
+    
+    <form> 
+        <h1>Student Registration Form</h1>
+     <label>Name</label>
+     <input type="text"
+     placeholder="Enter Name">
+     <label>Email</label>
+     <input type="text"
+     placeholder="Enter Email">
+     <label>Birthdate</label>
+     <input type="date">
+     <label>Gender</label>
+     <input type="radio" name="gender"
+     value="male"> Male
+     <input type="radio" name="gender"
+     value="female"> Female
+     <label>Skills</label>
+     <input type="checkbox" value="html">HTML
+     <input type="checkbox" value="CSS"> CSS
+     <input type="checkbox" value="javascript"> Javascript
+     <label>Course</label>
+     <select>
+        <option>BSIT</option>
+        <option>BSCS</option>
+        <option>BSEMC</option>
+        <option>BSACT</option>
+     </select>
+     <label>Bio</label>
+     <textarea rows="3" placeholder="Tell me About Yourself"></textarea>
+     <button type="submit">Submit</button>
+     <footer>&copy;2026 Student Registration Page</footer>
+
+
+      
+
+    </form>
+    
+</body>
+</html>
